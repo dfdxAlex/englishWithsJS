@@ -28,9 +28,9 @@ nav {
   pointer-events: auto; /* чтобы клики ловились именно модалкой */
 }
 
-.nav-link {
-  text-decoration: none;
-}
+// .nav-link {
+//   text-decoration: none;
+// }
 
 /* Кнопка вопроса */
 .button-help-nav {
@@ -62,6 +62,7 @@ nav {
 .button-help-nav,
 #gamburger-menu-open {
     color: white;
+    text-decoration: none;
     text-shadow:
         -1px -1px 0 rgba(0,0,0,.5),
          1px -1px 0 rgba(0,0,0,.5),
