@@ -27,6 +27,8 @@ import { CheatService } from '../CheatService.js';
 import { renderAppVersion } from '../view/renderAppVersion.js';
 import { LevelDataModel } from '../models/LevelDataModel.js';
 import { ButtonErrorController } from './ButtonErrorController.js';
+import { daimentInfo } from '../view/daimentInfo.js';
+import { htmlOldQuestionsCntr } from './htmlOldQuestionsCntr.js';
 
 export class AppController {
 
@@ -40,6 +42,10 @@ export class AppController {
 
             // накинуть фон при старте программы
             setBackground();
+
+            daimentInfo();
+
+            htmlOldQuestionsCntr();
 
             // объект работает с фиксированием ошибок
             const buttonErrorController = new ButtonErrorController({levelDataModel});
