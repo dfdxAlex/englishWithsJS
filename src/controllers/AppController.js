@@ -38,6 +38,9 @@ export class AppController {
             const menuC = new MenuController({level:DataOk.level.int});
             menuC.init();
 
+            // накинуть фон при старте программы
+            setBackground();
+
             // объект работает с фиксированием ошибок
             const buttonErrorController = new ButtonErrorController({levelDataModel});
 
