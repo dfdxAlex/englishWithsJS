@@ -29,6 +29,8 @@ import { LevelDataModel } from '../models/LevelDataModel.js';
 import { ButtonErrorController } from './ButtonErrorController.js';
 import { daimentInfo } from '../view/daimentInfo.js';
 import { htmlOldQuestionsCntr } from './htmlOldQuestionsCntr.js';
+import { scrollingBackground } from '../view/styles/bodyImages/setBackground/scrollingBackground.js';
+import { getRandomInt } from '../services/getRandomInt.js';
 
 export class AppController {
 
@@ -42,6 +44,9 @@ export class AppController {
 
             // накинуть фон при старте программы
             setBackground();
+
+            // запустить процесс смещения картинки фона
+            scrollingBackground(getRandomInt(1,5));
 
             daimentInfo();
 
@@ -178,6 +183,8 @@ export class AppController {
             }
             
         });
+
+        
 
     }
 }

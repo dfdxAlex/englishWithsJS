@@ -47,7 +47,7 @@ await new Promise((resolve) => {
   tegBody.style.backgroundRepeat = "no-repeat";
   tegBody.style.backgroundPosition = "center center";
 
-    scrollingBackground();
+    // scrollingBackground();
 
     setColorMenu();
 
