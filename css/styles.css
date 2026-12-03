@@ -9,6 +9,7 @@ html, body {
   min-height: 100vh; /* 👈 гарантирует, что фон тянется до низа */
 }
 
+
 .nav-transparent {
     position: relative;
     margin: auto;
