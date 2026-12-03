@@ -1,8 +1,10 @@
+// задает случайный размер шрифта
+
 import { getRandomNumber } from '../../../../services/setColorMenu/getRandomNumber.js';
 
 export function randomeFontSize(array)
 {
-    const fontSize = `${20/getRandomNumber(10,20)}em`;
+    const fontSize = `${20/getRandomNumber(15,20)}em`;
 
     // Создать массив с выбранными элементами
     array.forEach((el)=>{
@@ -13,7 +15,3 @@ export function randomeFontSize(array)
     });
     return fontSize;
 }
-
-randomeFontSize.help = `
-Функция устанавливает случайный размер шрифта.
-`;

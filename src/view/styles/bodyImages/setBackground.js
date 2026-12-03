@@ -30,7 +30,10 @@ await new Promise((resolve) => {
 
   // Если картинка загрузилась — ставим фон
   img.onload = () => {
-    document.body.style.backgroundImage = `url('${imageUrl}')`;
+    // document.body.style.backgroundImage = `url('${imageUrl}')`;
+    document
+    .getElementById('background-layer')
+    .style.backgroundImage = `url('${imageUrl}')`;
     resolve();
   };
 
@@ -46,8 +49,6 @@ await new Promise((resolve) => {
   tegBody.style.backgroundSize = "cover";
   tegBody.style.backgroundRepeat = "no-repeat";
   tegBody.style.backgroundPosition = "center center";
-
-    // scrollingBackground();
 
     setColorMenu();
 

@@ -1,5 +1,4 @@
-// По названию функция устанавливает бордер радиус, однако:
-// удобно было к этой функции припарковать установку цвета фона и цвета текста
+// По названию функция устанавливает бордер радиус
 
 export function setPaddingForSimple(list, padding = '15px')
 {
@@ -10,7 +9,3 @@ export function setPaddingForSimple(list, padding = '15px')
         }
     });
 }
-
-setPaddingForSimple.help = `
-Добавляет Padding на контейнеры, которые работают с тестом simple
-`;
