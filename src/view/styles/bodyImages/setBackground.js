@@ -9,7 +9,7 @@ import { scrollingBackground } from './setBackground/scrollingBackground.js';
 export async function setBackground() {
 
   // Сформировать полный путь к изображению
-  const numberImg = Math.floor(Math.random() * 88) + 1;
+  const numberImg = Math.floor(Math.random() * 113) + 1;
   const imageUrl = `css/images/background${numberImg}.jpg`;
 
   // Запомнить номер последнего выбранного фона, используется в других функциях

@@ -1,7 +1,7 @@
 
 export function scrollingBackground(id)
 {
-  id = 8;
+  // id = 8;
 
     // После загрузки накидывается класс SCSS для прокрутки фонового изображения вправо-влево
       setTimeout((id) => {
@@ -37,8 +37,5 @@ export function scrollingBackground(id)
           document
           .getElementById('background-layer')
           .classList.add('bg-portal');
-        
-
-      console.log(document.body.className);
       }, 1000, id);
 }

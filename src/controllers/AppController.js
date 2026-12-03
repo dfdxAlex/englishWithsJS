@@ -46,7 +46,7 @@ export class AppController {
             setBackground();
 
             // запустить процесс смещения картинки фона
-            scrollingBackground(getRandomInt(1,2));
+            scrollingBackground(getRandomInt(1,9));
 
             daimentInfo();
 
