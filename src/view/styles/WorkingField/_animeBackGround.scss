@@ -1,29 +1,4 @@
 
-// // смещение по горизонтали
-// .addForBackground {
-//       animation: bg-pan-horizontal 240s linear infinite alternate;
-// }
-
-// @keyframes bg-pan-horizontal {
-//   0%   { background-position: 50% center; }
-//   50%  { background-position: 0% center; }
-//   100% { background-position: 100% center; }
-// }
-
-// .addForBackground-stretchX {
-//       animation: stretchX 160s linear infinite alternate;
-// }
-
-// @keyframes stretchX {
-//     0%, 100% {
-//         background-size: 120% 120%;
-//     }
-
-//     50% {
-//         background-size: 140% 120%;
-//     }
-// }
-
 
 #background-layer {
     position: fixed;
@@ -38,49 +13,49 @@
 }
 
 .bg-horizontal {
-    animation: bg-horizontal 30s ease-in-out infinite alternate;
+    animation: bg-horizontal 10s ease-in-out infinite alternate;
 }
 
 @keyframes bg-horizontal {
     from {
-        transform: scale(1.2) translateX(-50px);
+        transform: translateX(-25px) scale(1.35);
     }
 
     to {
-        transform: scale(1.2) translateX(50px);
+        transform: translateX(25px) scale(1.35);
     }
 }
 
 // полет камеры
 .bg-camera {
-    animation: bg-camera 60s ease-in-out infinite;
+    animation: bg-camera 30s ease-in-out infinite;
 }
 
 @keyframes bg-camera {
     0% {
-        transform: scale(1.2) translate(0, 0);
+        transform: scale(1.4) translate(0, 0);
     }
 
     25% {
-        transform: scale(1.25) translate(-40px, -20px);
+        transform: scale(1.4) translate(-40px, -20px);
     }
 
     50% {
-        transform: scale(1.3) translate(20px, -40px);
+        transform: scale(1.4) translate(20px, -40px);
     }
 
     75% {
-        transform: scale(1.25) translate(40px, 20px);
+        transform: scale(1.4) translate(40px, 20px);
     }
 
     100% {
-        transform: scale(1.2) translate(0, 0);
+        transform: scale(1.4) translate(0, 0);
     }
 }
 
 // медленный зум
 .bg-zoom {
-    animation: bg-zoom 90s ease-in-out infinite alternate;
+    animation: bg-zoom 30s ease-in-out infinite alternate;
 }
 
 @keyframes bg-zoom {
@@ -89,22 +64,22 @@
     }
 
     to {
-        transform: scale(1.35);
+        transform: scale(1.75);
     }
 }
 
 // плавание корабля
 .bg-sway {
-    animation: bg-sway 20s ease-in-out infinite;
+    animation: bg-sway 10s ease-in-out infinite;
 }
 
 @keyframes bg-sway {
     0%,100% {
-        transform: scale(1.25) rotate(-0.5deg);
+        transform: scale(1.25) rotate(-0.7deg);
     }
 
     50% {
-        transform: scale(1.25) rotate(0.5deg);
+        transform: scale(1.25) rotate(0.7deg);
     }
 }
 
@@ -152,7 +127,7 @@
 
 // живая картина
 .bg-fantasy {
-    animation: bg-fantasy 60s ease-in-out infinite;
+    animation: bg-fantasy 20s ease-in-out infinite;
 }
 
 @keyframes bg-fantasy {
