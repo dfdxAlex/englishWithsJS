@@ -1,7 +1,7 @@
 
 export function scrollingBackground(id)
 {
-  id = 7;
+  // id = 7;
 
     // После загрузки накидывается класс SCSS для прокрутки фонового изображения вправо-влево
       setTimeout((id) => {
